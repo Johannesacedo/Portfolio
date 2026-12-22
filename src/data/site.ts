@@ -12,7 +12,7 @@ export const siteConfig = {
     "Building scalable, secure, and high-performance applications through modern software engineering, clean architecture, and intelligent technology.",
   description:
     "Johannes Acedo is a Senior Full-Stack .NET Developer with 8 years of experience building scalable, secure applications across banking, SaaS, healthcare, and government with C#, ASP.NET, React, and Azure for international teams.",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://johannesacedo.dev",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://johannesacedo-dev.vercel.app",
   email: "johannesacedofreelance@gmail.com",
   location: "Philippines",
   timezone: "GMT+8 (PHT)",
@@ -27,7 +27,7 @@ export const siteConfig = {
   // Placeholder profile URLs — replace with your real ones.
   socials: {
     github: "https://github.com/johannesacedo",
-    linkedin: "https://www.linkedin.com/in/johannesacedo",
+    linkedin: "https://www.linkedin.com/in/johannes-acedo-6305661bb",
   },
   keywords: [
     "Johannes Acedo",
