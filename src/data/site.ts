@@ -23,7 +23,7 @@ export const siteConfig = {
     fileName: "Johannes-Acedo-Resume.pdf",
   },
   // Set to a path under /public (e.g. "/images/profile.jpg") to replace the monogram placeholder.
-  profileImage: null as string | null,
+  profileImage: "/images/profile.jpg" as string | null,
   // Placeholder profile URLs — replace with your real ones.
   socials: {
     github: "https://github.com/johannesacedo",
