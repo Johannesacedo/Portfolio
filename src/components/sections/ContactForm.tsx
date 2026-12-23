@@ -140,10 +140,10 @@ export function ContactForm() {
         {fieldError("message")}
       </div>
 
-      {/* Honeypot field for bots — hidden from users and assistive tech. */}
-      <div className="absolute -left-[9999px]" aria-hidden>
-        <label htmlFor="contact-company">Company</label>
-        <input id="contact-company" type="text" name="company" tabIndex={-1} autoComplete="off" />
+      {/* Honeypot for bots. display:none and a neutral name keep autofill and password managers from filling it. */}
+      <div className="hidden" aria-hidden>
+        <label htmlFor="gotcha">Leave this field empty</label>
+        <input id="gotcha" type="text" name="_gotcha" tabIndex={-1} autoComplete="off" />
       </div>
 
       <div id="contact-status" aria-live="polite">

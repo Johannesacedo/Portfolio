@@ -34,7 +34,8 @@ export async function submitContact(
   };
 
   // Honeypot: real users never fill this hidden field. Pretend success for bots.
-  if (String(formData.get("company") ?? "").length > 0) {
+  if (String(formData.get("_gotcha") ?? "").length > 0) {
+    console.warn("[contact] Honeypot field was filled; submission discarded.");
     return { status: "success", message: "Thanks! Your message has been sent." };
   }
 
